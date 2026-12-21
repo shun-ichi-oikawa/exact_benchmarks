@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Oikawa"
+    given-names: "Shun-ichi"
+    orcid: "https://orcid.org/0009-0001-5603-2787"
+    affiliation: "Faculty of Engineering, Hokkaido University"
+    email: "oikawa@qe.eng.hokudai.ac.jp"
+title: "exact_benchmarks: Analytical Exact Solutions for Rigid Pendulum, Grad-B Drift, and Toroidal Gyromotion"
+version: "v1.0.0"
+date-released: 2026-12-21
+license: "GPL-3.0"
