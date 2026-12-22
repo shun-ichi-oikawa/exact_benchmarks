@@ -66,5 +66,6 @@ make clean
 
 * **Author**: Shun-ichi Oikawa (及川 俊一), Invited Teacher, Faculty of Engineering, Hokkaido University, Sapporo 060-8628, Japan
 * **Contact**: oikawa@qe.eng.hokudai.ac.jp
-* **ORCID**: https://orcid.org/0009-0001-5603-2787
+* **ORCID**: https://orcid.org
+* **Zenodo Archive**: DOI 10.5281/zenodo.25508411
 * **License**: GNU General Public License v3.0 (GPL-3.0) — see the `LICENSE` file for details.
